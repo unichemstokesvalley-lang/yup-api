@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Windows 12 | Code Berry Company</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #090e19;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 6%;
+            background: #101725;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .hero {
+            padding: 110px 20px;
+            text-align: center;
+            background: radial-gradient(
+                ellipse at top,
+                #174a94,
+                #090e19 75%
+            );
+        }
+
+        .version {
+            display: inline-block;
+            background: #ffffff15;
+            border: 1px solid #ffffff30;
+            padding: 10px 20px;
+            border-radius: 30px;
+            color: #bfdbfe;
+        }
+
+        h1 {
+            font-size: clamp(55px, 10vw, 100px);
+            margin: 25px 0 10px;
+            letter-spacing: -4px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #b7c5db;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 15px 28px;
+            margin: 8px;
+            border-radius: 10px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .button:hover {
+            background: #3b82f6;
+            transform: translateY(-3px);
+        }
+
+        .secondary {
+            background: #ffffff12;
+            border: 1px solid #ffffff30;
+        }
+
+        section {
+            padding: 60px 6%;
+        }
+
+        section h2 {
+            font-size: 34px;
+            text-align: center;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background: #131d2e;
+            border: 1px solid #ffffff15;
+            padding: 28px;
+            border-radius: 18px;
+        }
+
+        .card p {
+            color: #aebbd0;
+            line-height: 1.6;
+        }
+
+        .emoji {
+            font-size: 35px;
+        }
+
+        .terminal {
+            max-width: 800px;
+            margin: 30px auto;
+            background: #050505;
+            border: 1px solid #333;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .terminal-title {
+            padding: 12px 20px;
+            background: #202020;
+        }
+
+        pre {
+            padding: 20px;
+            color: #65e59a;
+            overflow-x: auto;
+            line-height: 1.8;
+        }
+
+        .download {
+            text-align: center;
+        }
+
+        footer {
+            padding: 40px 20px;
+            text-align: center;
+            color: #8290a6;
+            border-top: 1px solid #ffffff15;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Windows 12</div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#features">Features</a>
+            <a href="#developers">Developers</a>
+            <a href="#download">Download</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+
+        <div class="version">
+            BETA0.5 Mac Edition — Developer Updated
+        </div>
+
+        <h1>Windows 12</h1>
+
+        <p>
+            A different kind of desktop experience.<br>
+            Built for developers, creators and curious people.
+        </p>
+
+        <a class="button" href="#download">
+            Download Windows 12
+        </a>
+
+        <a class="button secondary" href="#features">
+            Explore features
+        </a>
+
+    </header>
+
+    <section id="features">
+
+        <h2>Meet Windows 12</h2>
+
+        <div class="features">
+
+            <div class="card">
+                <div class="emoji">💻</div>
+                <h3>Cross-platform</h3>
+                <p>
+                    Experience Windows 12 on Windows
+                    and macOS.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">📦</div>
+                <h3>Git Install</h3>
+                <p>
+                    Download and install applications
+                    directly from GitHub using a single
+                    terminal command.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">⚡</div>
+                <h3>HiddenTools</h3>
+                <p>
+                    Create applications that interact
+                    with Windows 12 through its
+                    developer API.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🔄</div>
+                <h3>Windows Updater</h3>
+                <p>
+                    Get new features and improvements
+                    through the built-in updater.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="developers">
+
+        <h2>Made for developers.</h2>
+
+        <div class="terminal">
+
+            <div class="terminal-title">
+                Windows Terminal 12
+            </div>
+
+            <pre>Windows 12 Terminal [Version 0.1]
+
+W12:/&gt; git-install unichemstokesvalley-lang/notepad-windows12-dev
+
+Downloading application...
+Successfully installed!
+
+W12:/&gt; _</pre>
+
+        </div>
+
+        <p style="text-align: center; color: #aebbd0;">
+            Write your applications in Python.
+            Publish them on GitHub.
+            Install them on Windows 12.
+        </p>
+
+    </section>
+
+    <section id="download" class="download">
+
+        <h2>Get Windows 12</h2>
+
+        <p>BETA0.5 Mac Edition: Developer Updated</p>
+
+        <p>Public download coming soon.</p>
+
+    </section>
+
+    <footer>
+
+        <strong>Code Berry Company</strong>
+
+        <p>Copyright © 2026 Code Berry Company.</p>
+
+        <p>
+            Windows 12 is an independent passion project
+            and is not affiliated with Microsoft or Apple.
+            It runs on top of an existing operating system.
+        </p>
+
+    </footer>
+
+</body>
+</html>
